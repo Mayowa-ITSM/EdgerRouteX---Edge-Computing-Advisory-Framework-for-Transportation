@@ -1,0 +1,2 @@
+# EdgerRouteX---Edge-Computing-Advisory-Framework-for-Transportation
+A web-based advisory tool that guides transportation stakeholders in exploring and planning edge computing implementations through tailored recommendations and roadmaps.  edgerx.vercel.app Topics case-studies  typescript  transportation recommendation-engine  decision-support edge-computing  tailwindcss  supabase nextjs15  roadmap-generator
