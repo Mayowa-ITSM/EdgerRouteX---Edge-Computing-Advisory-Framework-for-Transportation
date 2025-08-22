@@ -19,7 +19,6 @@ This project is a **decision-support framework** for the transportation sector, 
 * Provide a **downloadable roadmap** with clear phases
 * Offer access to curated **case studies and challenges**
 
-🔗 **System Architecture:** [View Diagram](https://hackmd.io/@codepraycode/rytaFuyYeg)
 
 ---
 
