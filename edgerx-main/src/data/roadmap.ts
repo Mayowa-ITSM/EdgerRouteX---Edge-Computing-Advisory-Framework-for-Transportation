@@ -1,0 +1,165 @@
+import { RoadmapPhase } from "@/types/form.types";
+import { Rocket, CheckCircle2, Cpu } from "lucide-react"; 
+
+export const trafficFlowRoadmap: RoadmapPhase[] = [
+  {
+    id: 1,
+    title: "Scoping & Baseline Study",
+    duration: "0–2 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Collect traffic data, select corridors, define KPIs (delay, throughput, emissions).",
+  },
+  {
+    id: 2,
+    title: "Architecture & Design",
+    duration: "2–4 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Choose edge controllers, network protocols, and simulation models. Approve system design.",
+  },
+  {
+    id: 3,
+    title: "Pilot Deployment (5–10 intersections)",
+    duration: "4–9 months",
+    status: "in-progress",
+    icon: Rocket,
+    details: "Deploy controllers with adaptive signal timing. Validate performance under live conditions.",
+  },
+  {
+    id: 4,
+    title: "City Center Expansion",
+    duration: "9–15 months",
+    status: "upcoming",
+    icon: Rocket,
+    details: "Scale deployment to high-density intersections and integrate GPS from bus fleets.",
+  },
+  {
+    id: 5,
+    title: "Network-wide Rollout",
+    duration: "15–24 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Expand to all major transport corridors with cloud integration and automated monitoring.",
+  },
+  {
+    id: 6,
+    title: "Continuous Optimization",
+    duration: "24–36 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "A/B testing of control strategies, digital twin simulations, and retraining ML models.",
+  },
+];
+
+
+export const safetyRoadmap: RoadmapPhase[] = [
+  {
+    id: 1,
+    title: "Foundation & Risk Assessment",
+    duration: "0–2 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Identify critical safety risks, select sensor types (dashcams, ADAS, accelerometers).",
+  },
+  {
+    id: 2,
+    title: "Closed-Pilot (10–20 vehicles)",
+    duration: "2–5 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Deploy onboard AI and local storage. Validate incident detection accuracy.",
+  },
+  {
+    id: 3,
+    title: "Fleet Pilot (50–100 vehicles)",
+    duration: "5–9 months",
+    status: "in-progress",
+    icon: Rocket,
+    details: "Integrate real-time data into safety monitoring dashboard. Begin driver feedback trials.",
+  },
+  {
+    id: 4,
+    title: "Integration with Transport Authority",
+    duration: "9–15 months",
+    status: "upcoming",
+    icon: Rocket,
+    details: "Share safety alerts with regional authorities for compliance and oversight.",
+  },
+  {
+    id: 5,
+    title: "Fleet-wide Rollout",
+    duration: "15–24 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Deploy across full fleet. Establish SLAs and response protocols with emergency services.",
+  },
+  {
+    id: 6,
+    title: "Policy & Continuous Monitoring",
+    duration: "24–36 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Embed safety analytics into standard operating procedures, update models yearly.",
+  },
+];
+
+
+export const predictiveMaintenanceRoadmap: RoadmapPhase[] = [
+  {
+    id: 1,
+    title: "Baseline Assessment",
+    duration: "0–3 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Identify critical subsystems (brakes, engines, HVAC). Collect historical fault data.",
+  },
+  {
+    id: 2,
+    title: "Sensor Deployment (Brakes & Wheels)",
+    duration: "3–6 months",
+    status: "completed",
+    icon: Cpu,
+    details: "Install vibration/temperature sensors. Train initial ML models for brake wear.",
+  },
+  {
+    id: 3,
+    title: "Depot Pilot",
+    duration: "6–12 months",
+    status: "in-progress",
+    icon: Rocket,
+    details: "Pilot on 20–30 vehicles. Validate predictions vs actual failures. Calibrate thresholds.",
+  },
+  {
+    id: 4,
+    title: "Multi-System Expansion",
+    duration: "12–18 months",
+    status: "upcoming",
+    icon: Rocket,
+    details: "Extend predictive analytics to engines, transmissions, and HVAC subsystems.",
+  },
+  {
+    id: 5,
+    title: "Multi-Depot Rollout",
+    duration: "18–24 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Deploy across multiple depots. Integrate with maintenance scheduling software.",
+  },
+  {
+    id: 6,
+    title: "Fleet-wide Predictive Maintenance",
+    duration: "24–36 months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Scale across entire fleet. Enable cloud-edge hybrid storage for long-term analysis.",
+  },
+  {
+    id: 7,
+    title: "Continuous Improvement",
+    duration: "36+ months",
+    status: "upcoming",
+    icon: CheckCircle2,
+    details: "Refine ML models, embed predictive analytics into asset lifecycle planning.",
+  },
+];
